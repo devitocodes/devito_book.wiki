@@ -1,6 +1,6 @@
 Welcome to the Devito Book wiki!
 
-Here you can find useful information relating to the Devito Book, such as common troubleshooting fixes and tips for contributors to the project. Make sure you take a look at the `CONTRIBUTORS.MD` file too for guidance on how to contribute.
+Here you can find useful information relating to the Devito Book, such as common troubleshooting fixes and tips for contributors to the project. Feel free to take a look at `CONTRIBUTORS.MD` for guidance on how to contribute.
 
 * Development
   * [Why are there red LaTeX like symbols in my notebook?](https://github.com/devitocodes/devito_book/wiki/Why-are-there-red-LaTeX-like-symbols-in-my-notebook%3F)
