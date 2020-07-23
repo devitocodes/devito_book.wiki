@@ -5,7 +5,7 @@ The original book code is written in Python 2, whereas Jupyter notebook will be 
 
 #### Undeclared variables
 
-In addition, many code segments in the book are written under the assumption that certain variables have been declared earlier. If these variables are never actually declared, Jupyter notebook will throw an error, stating that the variable was not found. In these cases, please do one of the following:
+Many code segments in the book are written under the assumption that certain variables have been declared earlier. If these variables are never actually declared, Jupyter notebook will throw an error, stating that the variable was not found. In these cases, please do one of the following:
 
 * Initialise the undeclared variables before the code segment
 * Turn the code segment into a function which accepts the undeclared variables as parameters
