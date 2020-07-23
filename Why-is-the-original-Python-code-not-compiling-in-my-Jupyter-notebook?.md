@@ -1,0 +1,3 @@
+The original book code is written in Python 2, whereas Jupyter notebook will be running Python 3. One of the most common issues that occurs as a result of this is `print` statements not compiling, since Python 3 expects brackets around what is being printed and Python 2 does not.
+
+In addition, many code segments in the book are written under the assumption that certain variables have been declared earlier. If these variables are never actually declared, Jupyter notebook will throw an error, stating that the variable was not found. In these cases, please initialise the unknown variables above the code segment, or turn the code segment into a function which accepts the unknown variables as parameters.
