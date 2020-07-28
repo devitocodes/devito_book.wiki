@@ -3,7 +3,7 @@ Links to other parts of the same Jupyter notebook should already work. However, 
 
 <img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/wave_notebook_link_before_formatting.png" width="220" height="40">
 
-Clicking this should take us to the correct section of the notebook, which is called "Implementation of Neumann conditions" for this example. If we double click on the notebook cell, we should see the following Markdown:
+Clicking this should take us to another section within this notebook, which is called "Implementation of Neumann conditions" in this example. If we double click on the notebook cell, we should see the following Markdown:
 
 ```
 [wave:pde2:Neumann:impl](#wave:pde2:Neumann:impl)
