@@ -15,7 +15,7 @@ If you find a red symbol that has not yet been formatted, feel free to correct i
 
 If you now rerun the Jupyter notebook that was showing the red symbols (and, indeed, any others that had the same formatting issue), it should be displayed correctly.
 
-For examples of DocOnce commands and their pure LaTeX counterparts, see pages 8 and 9 of the [DocOnce documentation](http://hplgit.github.io/setup4book-doconce/doc/pub/book.pdf).
+For examples of DocOnce commands and their pure LaTeX counterparts, see pages 8 and 9 of the [DocOnce documentation](http://hplgit.github.io/setup4book-doconce/doc/pub/book.pdf). If the command you are trying to replace is not in this documentation, take a look at the corresponding section in the [original book pdf](https://github.com/devitocodes/devito_book/blob/master/doc/pub/book/pdf/fdm-book-4screen.pdf) to see what it should look like.
 
 ### Things to keep in mind
 
