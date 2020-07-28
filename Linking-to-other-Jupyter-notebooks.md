@@ -1,6 +1,6 @@
 Links to other Jupyter notebooks will initially not work. For example, if we are in the `wave1D_fd2.ipynb` notebook, we might come across a link like the following:
 
-<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_different_notebook/before.png" width="220" height="40">
+<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_different_notebook/before.png" width="220" height="35">
 
 Clicking this will not do anything. If we double click on the notebook cell, we should see the following Markdown:
 
@@ -28,6 +28,6 @@ Now, our link will look the same, but when we click it, it should open the `wave
 
 Now, when we run our cell, we should see the following:
 
-<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_different_notebook/after.png" width="220" height="40">
+<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_different_notebook/after.png" width="230" height="50">
 
 and clicking this should take us to the same notebook and same section as before.
