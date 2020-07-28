@@ -10,6 +10,8 @@ Clicking this will not do anything. If we double click on the notebook cell, we 
 
 The text in the square brackets is what the reader of the notebook sees, while the text in the normal brackets is the reference to the section we want to open when the link is clicked.
 
+## What to do
+
 **Step 1:** Figure out which notebook this should link to. At this stage, it would be a good idea to look at the corresponding section for this notebook in the [original book pdf](https://github.com/devitocodes/devito_book/blob/master/doc/pub/book/pdf/fdm-book-4screen.pdf) and find out which part of the book is being referred to. There is also a readme in each subdirectory in `fdm-devito-notebooks` that explains which notebook corresponds to which book chapters for each section. You can use both of these to work out which notebook needs to be opened when clicking on the link.
 
 For this example, we find that `wave_analysis.ipynb` contains the book section, and so we change the Markdown to the following:
