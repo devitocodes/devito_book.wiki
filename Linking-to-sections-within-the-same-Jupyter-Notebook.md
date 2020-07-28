@@ -1,4 +1,3 @@
-## Links within the same Jupyter Notebook
 
 Links to other parts of the same Jupyter notebook should already work. However, they will not have very meaningful names when displayed to the reader. For example, if we are in the `wave1D_fd2.ipynb` notebook, we might come across a link like the following:
 
