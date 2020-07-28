@@ -8,3 +8,5 @@ Here you can find useful information relating to the Devito Book, such as common
 
 * Formatting of Jupyter notebooks
   * [Why are there red LaTeX like symbols in my notebook?](https://github.com/devitocodes/devito_book/wiki/Why-are-there-red-LaTeX-like-symbols-in-my-notebook%3F)
+  * [Linking to sections within the same Jupyter notebook](https://github.com/devitocodes/devito_book/wiki/Linking-to-sections-within-the-same-Jupyter-Notebook)
+  * [Linking to other Jupyter notebooks](https://github.com/devitocodes/devito_book/wiki/Linking-to-other-Jupyter-notebooks)
