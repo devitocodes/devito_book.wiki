@@ -33,3 +33,10 @@ Now, when we run our cell, we should see the following:
 <img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_different_notebook/after.png" width="230" height="50">
 
 and clicking this should take us to the same notebook and same section as before.
+
+## Find and replace
+
+Once you have verified that the above works, you can apply this to all links in this notebook by clicking `Edit` -> `Find and Replace`. Then click the up-and-down button (as shown below) to replace all occurrences.
+
+![](https://i.stack.imgur.com/wsxrj.png)
+
