@@ -1,6 +1,6 @@
 Welcome to the Devito Book wiki!
 
-Here you can find useful information relating to the Devito Book, such as common troubleshooting fixes and tips for contributors to the project. Feel free to take a look at `CONTRIBUTORS.MD` for guidance on how to contribute.
+Here you can find useful information relating to the Devito Book, such as common troubleshooting fixes and tips for contributors to the project. Feel free to take a look at [CONTRIBUTING.MD](https://github.com/devitocodes/devito_book/blob/master/CONTRIBUTING.md) for guidance on how to contribute.
 
 * General
   * [How do I test a notebook or set of notebooks with Devito implementations?](https://github.com/devitocodes/devito_book/wiki/How-do-I-test-a-notebook-or-set-of-notebooks-with-Devito-implementations%3F)
