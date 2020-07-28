@@ -2,7 +2,7 @@
 
 Links to other parts of the same Jupyter notebook should already work. However, they will not have very meaningful names when displayed to the reader. For example, if we are in the `wave1D_fd2.ipynb` notebook, we might come across a link like the following:
 
-<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/wave_notebook_link.png" width="220" height="40">
+<img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/wave_notebook_link_before_formatting.png" width="220" height="40">
 
 Clicking this should take us to the correct section of the notebook, which is called "Implementation of Neumann conditions" for this example. If we double click on the notebook cell, we should see the following Markdown:
 
