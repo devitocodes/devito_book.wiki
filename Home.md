@@ -12,3 +12,4 @@ Here you can find useful information relating to the Devito Book, such as common
   * [Linking to sections within the same Jupyter notebook](https://github.com/devitocodes/devito_book/wiki/Linking-to-sections-within-the-same-Jupyter-Notebook)
   * [Linking to other Jupyter notebooks](https://github.com/devitocodes/devito_book/wiki/Linking-to-other-Jupyter-notebooks)
   * [Linking to html files](https://github.com/devitocodes/devito_book/wiki/Linking-to-html-files)
+  * [Linking to videos](https://github.com/devitocodes/devito_book/wiki/Linking-to-videos)
