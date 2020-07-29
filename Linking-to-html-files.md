@@ -30,6 +30,8 @@ There should be an animation here, but because web pages are not allowed to acce
 https://nbviewer.jupyter.org/github/devitocodes/devito_book/tree/<branch-name>/
 ```
 
+where `<branch-name>` is the name of the branch you are working on.
+
 In this example, if we navigate to [this link](https://nbviewer.jupyter.org/github/devitocodes/devito_book/blob/master/fdm-devito-notebooks/02_wave/wave1D_fd2.ipynb) and we click on the "web page" link in the first paragraph, we get taken to a page like this:
 
 <img src="https://github.com/devitocodes/devito_book/blob/master/wiki-images/link_repo_web_page/web_page_with_images.png" width="480" height="400">
