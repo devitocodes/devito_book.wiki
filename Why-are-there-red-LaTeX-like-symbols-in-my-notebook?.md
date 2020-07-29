@@ -20,4 +20,4 @@ For examples of DocOnce commands and their pure LaTeX counterparts, see pages 8 
 ### Things to keep in mind
 
 * The `sed` command requires **three** backslashes in a string to recognise one. See `formatLatex.sh` for examples
-* If you are unsure of what the pure LaTeX equivalent of a DocOnce command is, and it is not in the [DocOnce documentation](http://hplgit.github.io/setup4book-doconce/doc/pub/book.pdf), take a look at the published version of the book under `doc/pub` for an idea of what it should look like
+* If you are unsure of what the pure LaTeX equivalent of a DocOnce command is, and it is not in the [DocOnce documentation](http://hplgit.github.io/setup4book-doconce/doc/pub/book.pdf), take a look at the [original book pdf](https://github.com/devitocodes/devito_book/blob/master/doc/pub/book/pdf/fdm-book-4screen.pdf) under `doc/pub` for an idea of what it should look like
