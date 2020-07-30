@@ -34,6 +34,12 @@ Now, when we run our cell, we should see the following:
 
 and clicking this should take us to the same notebook and same section as before.
 
+**NB:** This works with notebooks in different directories too - all we need to do is provide the path. If we wanted to access this notebook section from `01_vib`, for example, we would put:
+
+```
+[Numerical dispersion relation](../02_wave/wave_analysis.ipynb#wave:pde1:num:dispersion)
+```
+
 ## Find and replace
 
 Once you have verified that the above works, you can apply this to all links in this notebook by clicking `Edit` -> `Find and Replace`. Then click the up-and-down button (as shown below) to replace all occurrences.
