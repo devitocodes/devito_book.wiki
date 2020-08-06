@@ -4,7 +4,7 @@ Here you can find useful information relating to the Devito Book, such as common
 
 * General
   * [How do I test a notebook or set of notebooks with Devito implementations?](https://github.com/devitocodes/devito_book/wiki/How-do-I-test-a-notebook-or-set-of-notebooks-with-Devito-implementations%3F)
-  * [Why is the original Python code not compiling in my Jupyter notebook?](https://github.com/devitocodes/devito_book/wiki/Why-is-the-original-Python-code-not-compiling-in-my-Jupyter-notebook%3F)
+  * [How to deal with Python code snippets in a notebook](https://github.com/devitocodes/devito_book/wiki/How-to-deal-with-Python-code-snippets-in-a-notebook)
   * [How should I go about implementing the existing Python functions using Devito?](https://github.com/devitocodes/devito_book/wiki/How-should-I-go-about-implementing-the-existing-Python-functions-using-Devito%3F)
 
 * Formatting of Jupyter notebooks
