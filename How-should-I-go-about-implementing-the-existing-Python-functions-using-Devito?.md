@@ -1,4 +1,4 @@
-When implementing the existing Python functions in `fdm-devito-notebooks` using Devito, open the notebook you are working on and work out if the code is from the corresponding Python file in `src-<section>` or more like pseudocode. Take a look at [this page](https://github.com/devitocodes/devito_book/wiki/How-to-deal-with-Python-code-snippets-in-a-notebook) to see what you should do in terms of initial formatting.
+When implementing the existing Python functions in `fdm-devito-notebooks` using Devito, open the notebook you are working on and work out if the code is from the corresponding Python file in `src-<section>` or more like pseudocode. Take a look at [this page](https://github.com/devitocodes/devito_book/wiki/Formatting-Jupyter-notebook-code-blocks) to see what you should do in terms of initial formatting.
 
 If your code was pseudocode, all you need to do is change the code in the notebook to use Devito (if applicable) and you're done!
 
