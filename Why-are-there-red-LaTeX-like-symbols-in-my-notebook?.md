@@ -2,6 +2,6 @@ The [original textbook](https://github.com/hplgit/fdm-book) that the Devito Book
 
 ## Find and replace
 
-Once you have verified that the above works, you can apply this to all links in this notebook by clicking `Edit` -> `Find and Replace`. Then click the up-and-down button (as shown below) to replace all occurrences.
+You can apply formatting throughout a notebook by clicking `Edit` -> `Find and Replace`. Then click the up-and-down button (as shown below) to replace all occurrences.
 
 ![](https://i.stack.imgur.com/wsxrj.png)
