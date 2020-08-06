@@ -5,7 +5,7 @@ There are two types of Python code snippet in these notebooks:
 * Python 2 code that compiles and is duplicated in one of the `.py` files in `src-<section>`
 * 'Semi-pseudocode' that does not compile.
 
-The code in the notebooks and Python files is currently written in Python 2, whereas the Jupyter notebooks use Python 3.
+The code from the original book is written in Python 2, whereas the Jupyter notebooks expect Python 3.
 
 ## Code that compiles
 
