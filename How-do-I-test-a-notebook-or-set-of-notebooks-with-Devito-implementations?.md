@@ -1,3 +1,5 @@
+This page outlines how you can run verification tests for a notebook.
+
 1. Navigate to the directory that contains the notebook(s) you want to test.
 2. Enter the directory that contains the code and tests for the relevant notebook(s), which will be labelled `src-<chapter>`. 
 3. Find the Python file that contains the code for the notebook(s) you want to test.
